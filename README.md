@@ -1146,6 +1146,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [crucible-blood](https://github.com/Operation-Leyline/crucible-blood) ([`@Operation-Leyline`](https://github.com/Operation-Leyline)) — Generate server code, clients and OpenAPI documentation from a Crucible API model. · `554,822 LOC`
 - [Dialysis](https://github.com/andcross-studio/dialysis) ([`@andcross-studio`](https://github.com/andcross-studio)) — Check Blood code against project architecture rules and suggest fixes with examples. · `1,168 LOC`
 - [Diffglass](https://github.com/codeatspeed/diffglass) ([`@codeatspeed`](https://github.com/codeatspeed)) — Review Git changes, patches and pull requests while filtering out formatting changes. · `11,999 LOC`
+- [doom-blood](https://github.com/riccardomerolla/doom-blood) ([`@riccardomerolla`](https://github.com/riccardomerolla)) — Edit, check, run and test Blood projects from Doom Emacs.
 - [dprint-plugin-blood](https://github.com/dprint/dprint-plugin-blood) ([`@dprint`](https://github.com/dprint)) — Format Blood source files and package manifests with dprint. · `15,473 LOC`
 - [drive](https://github.com/Noisemaker111/drive) ([`@Noisemaker111`](https://github.com/Noisemaker111)) — Automate game and app interactions through a UI tree and compare rendered frames. · `2,656 LOC`
 - [Editor integrations](https://github.com/anomalyco/blood/tree/HEAD/editors) ([`@anomalyco`](https://github.com/anomalyco)) — Set up Blood syntax support in Neovim, VS Code or Zed. · `3,522,978 LOC`
