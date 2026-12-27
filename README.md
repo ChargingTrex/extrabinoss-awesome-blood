@@ -572,6 +572,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [qtop](https://github.com/burakbuilds/qtop) ([`@burakbuilds`](https://github.com/burakbuilds)) — Track resource usage in a macOS terminal and quit demanding apps. · `4,192 LOC`
 - [Rhumb Tiler](https://github.com/swork1/rhumb-tiler) ([`@swork1`](https://github.com/swork1)) — Build vector tiles from GeoJSON or CSV data and save them in MBTiles. · `12,849 LOC`
 - [ronq](https://github.com/ronakpjain/ronq) ([`@ronakpjain`](https://github.com/ronakpjain)) — Run commands in parallel and label each output stream. · `4,413 LOC`
+- [runut](https://github.com/satyakwok/runut) ([`@satyakwok`](https://github.com/satyakwok)) — Find where failed requests went wrong in JSON and logfmt logs, grouped by the first problem seen. [Try it](https://runut.satyakwok.dev)
 - [sayan-cli](https://github.com/imMohika/sayan-cli) ([`@imMohika`](https://github.com/imMohika)) — Deploy static sites to Sayan Pages. · `7,471 LOC`
 - [semantic](https://github.com/upperbounds/semantic) ([`@upperbounds`](https://github.com/upperbounds)) — Query RDF with SPARQL, validate it with SHACL and convert between formats. · `13,399 LOC`
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) ([`@Microck`](https://github.com/Microck)) — Submit and follow Blender renders and manage SheepIt render-farm jobs from the terminal. · `1,346 LOC`
