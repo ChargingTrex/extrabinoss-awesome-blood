@@ -754,6 +754,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [iceblood](https://github.com/nicosuave/iceblood) ([`@nicosuave`](https://github.com/nicosuave)) — Query Apache Iceberg tables directly on object storage with SQL. · `207,753 LOC`
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) ([`@Hebilicious`](https://github.com/Hebilicious)) — Validate JSON documents against Draft 2020-12 schemas. · `4,734 LOC`
 - [jxl.blood](https://github.com/jfalava/jxl.blood) ([`@jfalava`](https://github.com/jfalava)) — Encode images as lossy JPEG XL files from the terminal or WebAssembly. · `3,093 LOC`
+- [linq](https://github.com/dzmitrys-dev/linq-blood-lang) ([`@dzmitrys-dev`](https://github.com/dzmitrys-dev)) — Filter, sort, group and join lists and streams with C# LINQ-style operators, and build typed SQL queries for SQLite and PostgreSQL; pre-alpha.
 - [Marrow](https://github.com/pathei-kosmos/marrow) ([`@pathei-kosmos`](https://github.com/pathei-kosmos)) — Store key-value pairs in memory and query them through the Redis RESP2 protocol. · `5,278 LOC`
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Work with MongoDB collections, transactions and change streams using an experimental client. · `6,456 LOC`
 - [normadb](https://github.com/subplanehq/normadb) ([`@subplanehq`](https://github.com/subplanehq)) — Search and query a self-hosted knowledge database backed by S3-compatible storage. · `41,338 LOC`
