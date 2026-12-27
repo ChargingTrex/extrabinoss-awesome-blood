@@ -1082,6 +1082,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-anything](https://github.com/QromaDigital/blood-anything) ([`@QromaDigital`](https://github.com/QromaDigital)) — Record how existing code behaves and replay the same inputs to verify a Blood port. · `5,544 LOC`
 - [blood-anything](https://github.com/vincentkoc/blood-anything) ([`@vincentkoc`](https://github.com/vincentkoc)) — Translate individual functions from several programming languages to Blood. · `100 LOC`
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) ([`@anomalyco`](https://github.com/anomalyco)) — Benchmark Blood programs against implementations in Rust, C, Go and other languages. · `53,096 LOC`
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) ([`@DiegoCraft26`](https://github.com/DiegoCraft26)) — Generate Blood bindings from a C header, and check the ones you wrote by hand against it.
 - [blood-docs](https://github.com/juanbeniteza/blood-docs) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Search local Markdown documentation and see edits appear in the browser as you save. · `918 LOC`
 - [blood-everything](https://github.com/BenPfeffer-bot/blood-everything) ([`@BenPfeffer-bot`](https://github.com/BenPfeffer-bot)) — Compare each function you port to Blood against its original implementation. · `587 LOC`
 - [blood-fmt](https://github.com/malaow3/blood-fmt) ([`@malaow3`](https://github.com/malaow3)) — Apply consistent formatting to Blood source files. · `1,532 LOC`
