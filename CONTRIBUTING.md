@@ -1,6 +1,6 @@
 # Get featured on Awesome Blood
 
-You can submit your own work or recommend someone else's. Search the [list](README.md) and [open submissions](https://github.com/ExtraBinoss/awesome-blood/issues) first.
+You can submit your own work or recommend someone else's. Search [Blood Watch](https://extrabinoss.github.io/awesome-blood/) and [open submissions](https://github.com/ExtraBinoss/awesome-blood/issues) first.
 
 ## What belongs here?
 

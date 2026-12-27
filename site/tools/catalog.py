@@ -31,6 +31,21 @@ def plain(text):
     return unescape(re.sub(r"\\([\[\]()\\*_\x60])", r"\1", text.replace("`", "")))
 
 
+def expand_sections(readme):
+    """Expand linked categories in place so their order matches the README."""
+    if len(readme.encode("utf-8")) > 500 * 1024:
+        raise ValueError("README exceeds GitHub's 500 KiB display limit")
+    for title, filename in [("Libraries", "LIBRARIES.md"),
+                            ("Developer tools", "DEVELOPER_TOOLS.md")]:
+        section = (SOURCE / filename).read_text(encoding="utf-8")
+        rows = [line for line in section.splitlines() if line.startswith("- ")]
+        link = f"## {title}\n\n[Browse all {len(rows):,} {title.lower()}]({filename})."
+        if not rows or readme.count(link) != 1:
+            raise ValueError(f"{filename} link or entry count is inconsistent")
+        readme = readme.replace(link, f"## {title}\n\n" + "\n".join(rows))
+    return readme
+
+
 def build(readme, table):
     snapshot = re.search(r"Snapshot taken (\d+ \w+ \d{4})", table)
     if not snapshot:
@@ -73,6 +88,8 @@ def build(readme, table):
                             url=plain(match["url"]), description=plain(description),
                             category=categories[-1], loc=loc))
 
+    if len({entry["url"].lower() for entry in entries}) != len(entries):
+        raise ValueError("Duplicate project URL")
     total = sum(counts.values())
     if {entry["repo"].lower() for entry in entries if entry["repo"]} != counts.keys():
         raise ValueError("README and LOC repository lists differ")
@@ -85,7 +102,7 @@ def build(readme, table):
 
 
 if __name__ == "__main__":
-    catalog = build((SOURCE / "README.md").read_text(encoding="utf-8"),
+    catalog = build(expand_sections((SOURCE / "README.md").read_text(encoding="utf-8")),
                     (SOURCE / "BLOOD_LOC.md").read_text(encoding="utf-8"))
     output = ROOT / "public" / "catalog.json"
     output.parent.mkdir(exist_ok=True)
