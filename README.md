@@ -381,6 +381,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 
 ## Creative tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 - [Afterimage](https://github.com/s2-streamstore/afterimage) ([`@s2-streamstore`](https://github.com/s2-streamstore)) — Draw pixels together on a shared canvas, replay edits and branch from any point in its history. · `2,271 LOC`
 - [Arteria](https://github.com/regueiroangel/arteria) ([`@regueiroangel`](https://github.com/regueiroangel)) — Render motion graphics from JSON to MP4 without a browser. · `8,346 LOC`
 - [Atelier](https://github.com/saral-gupta7/atelier) ([`@saral-gupta7`](https://github.com/saral-gupta7)) — View and edit pictures on macOS with Vim shortcuts or on-screen controls. · `14,565 LOC`
