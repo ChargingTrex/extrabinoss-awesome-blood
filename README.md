@@ -465,6 +465,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [aero-blood](https://github.com/OxFrancesco/aero-blood) ([`@OxFrancesco`](https://github.com/OxFrancesco)) — Explore Aero liquidity pools from the terminal with an unofficial, unaudited client. · `20,008 LOC`
 - [andcross open library](https://github.com/andcross-studio/open-library) ([`@andcross-studio`](https://github.com/andcross-studio)) — Download, verify and read openly licensed Bible translations from the terminal. · `13,625 LOC`
 - [baoc](https://github.com/WillCraig/baoc) ([`@WillCraig`](https://github.com/WillCraig)) — Work through Advent of Code puzzles from the terminal. · `1,833 LOC`
+- [bcloc](https://github.com/caspiano/blood-cloc) ([`@caspiano`](https://github.com/caspiano)) — Count code, comments and blank lines by language.
 - [bcore](https://github.com/maria-rcks/bcore) ([`@maria-rcks`](https://github.com/maria-rcks)) — Copy files, concatenate text and sort lines with Blood versions of core shell utilities. · `7,001 LOC`
 - [bcsv](https://github.com/anomalyco/blood/tree/HEAD/apps/bcsv) ([`@anomalyco`](https://github.com/anomalyco)) — Filter columns, compute statistics and convert CSV or TSV files. · `3,522,978 LOC`
 - [bdiff](https://github.com/smrdotgg/bdiff) ([`@smrdotgg`](https://github.com/smrdotgg)) — Compare files and directories with a Blood reimplementation of GNU diff. · `7,881 LOC`
