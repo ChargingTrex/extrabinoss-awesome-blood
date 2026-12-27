@@ -879,6 +879,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-snippets](https://github.com/msalexms/blood-snippets) ([`@msalexms`](https://github.com/msalexms)) — Store parameterized command templates in TOML. · `279 LOC`
 - [blood-speculative](https://github.com/0xZKnw/blood-speculative) ([`@0xZKnw`](https://github.com/0xZKnw)) — Draft speculative-decoding tokens with prompt lookup and verify them with greedy or probabilistic acceptance. · `1,696 LOC`
 - [blood-subtitle](https://github.com/Sepinz/blood-subtitle) ([`@Sepinz`](https://github.com/Sepinz)) — Read, convert and retime SRT and WebVTT subtitles. · `1,487 LOC`
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) ([`@y0u-0`](https://github.com/y0u-0)) — Group nearby map points into clusters in browsers and Node, using supercluster with its loading rewritten in Blood.
 - [blood-tensor](https://github.com/0xZKnw/blood-tensor) ([`@0xZKnw`](https://github.com/0xZKnw)) — Work with checked CPU tensors, NumPy-style broadcasting, FP32 matrix multiplication and softmax. · `1,592 LOC`
 - [blood-tensor-metal](https://github.com/0xZKnw/blood-tensor-metal) ([`@0xZKnw`](https://github.com/0xZKnw)) — Run tiled FP32 matrix multiplication, addition and row softmax on Apple Metal. · `1,255 LOC`
 - [blood-termstream](https://github.com/msalexms/blood-termstream) ([`@msalexms`](https://github.com/msalexms)) — Strip terminal escape sequences and buffer recent output. · `446 LOC`
@@ -886,6 +887,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-touch-id](https://github.com/burakbuilds/blood-touch-id) ([`@burakbuilds`](https://github.com/burakbuilds)) — Request macOS Touch ID authentication from a Blood application. · `92 LOC`
 - [blood-tunnel](https://github.com/msalexms/blood-tunnel) ([`@msalexms`](https://github.com/msalexms)) — Represent local, remote and dynamic SSH forwarding rules. · `501 LOC`
 - [blood-update](https://github.com/msalexms/blood-update) ([`@msalexms`](https://github.com/msalexms)) — Parse GitHub release metadata to compare versions and select an installer. · `584 LOC`
+- [blood-vad](https://github.com/y0u-0/blood-vad) ([`@y0u-0`](https://github.com/y0u-0)) — Detect when someone is speaking in live audio or recordings, in browsers and on servers.
 - [blood-wasm](https://github.com/0xZKnw/blood-wasm) ([`@0xZKnw`](https://github.com/0xZKnw)) — Run a subset of WebAssembly 1.0 with limits on memory and execution steps. · `3,888 LOC`
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) ([`@adonm`](https://github.com/adonm)) — Render Blood UI windows on Wayland using shared memory and software compositing. · `6,778 LOC`
 - [blood-web](https://github.com/adonm/blood-web) ([`@adonm`](https://github.com/adonm)) — Parse HTML and CSS, lay out pages and run JavaScript in a modular web engine. · `167,086 LOC`
