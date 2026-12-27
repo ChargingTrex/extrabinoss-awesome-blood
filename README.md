@@ -184,6 +184,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Timbre Blood](https://github.com/webville-dev/timbre-blood) ([`@webville-dev`](https://github.com/webville-dev)) — Play Spotify tracks in a native Linux client. · `10,029 LOC`
 - [Todo](https://github.com/TheDougJohnson/doug-blood) ([`@TheDougJohnson`](https://github.com/TheDougJohnson)) — Explore a single-window task list built with Blood UI for macOS. · `87 LOC`
 - [torrential](https://github.com/nexxeln/torrential) ([`@nexxeln`](https://github.com/nexxeln)) — Find movies and shows and start watching before the download finishes. · `86,981 LOC`
+- [Traylit](https://github.com/PranshuBasak/Traylit) ([`@PranshuBasak`](https://github.com/PranshuBasak)) — Edit images, convert video and audio, and tidy text with sixty small tools in the Windows tray. [Try it](https://traylit.pranshubasak.site)
 - [TsuruPDF](https://github.com/claudiumio/tsurupdf-blood) ([`@claudiumio`](https://github.com/claudiumio)) — Search PDFs, add notes and print annotated copies. · `21,539 LOC`
 - [ttrpg-gm-campaign-manager](https://github.com/ricky-yosh/ttrpg-gm-campaign-manager) ([`@ricky-yosh`](https://github.com/ricky-yosh)) — Organize tabletop role-playing campaigns. · `37,912 LOC`
 - [Type O](https://github.com/montnyc/type-o) ([`@montnyc`](https://github.com/montnyc)) — Write Markdown on macOS with an ink effect that responds to typing speed. · `9,351 LOC`
