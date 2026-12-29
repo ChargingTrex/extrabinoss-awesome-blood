@@ -263,6 +263,7 @@
 - [Estate Release](https://github.com/Automancer-Ltd/estate-release) ([`@Automancer-Ltd`](https://github.com/Automancer-Ltd)) — Plan, rehearse and resume deployments for Automancer projects. · `14,465 LOC`
 - [Evlog Lens](https://github.com/Dyrean/evlog-lens) ([`@Dyrean`](https://github.com/Dyrean)) — Search structured logs and trace requests across a session timeline. · `3,284 LOC`
 - [evo-blood](https://github.com/Angroys/evo-blood) ([`@Angroys`](https://github.com/Angroys)) — Run and score automated experiments in a Git repository. · `2,439 LOC`
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) ([`@ChargingTrex`](https://github.com/ChargingTrex)) — Profile Blood workloads or port CPU-bound hotspots into verified Blood cdylib and wasm32 modules with an AI coding agent.
 - [Fauxform](https://github.com/williamspencer/fauxform) ([`@williamspencer`](https://github.com/williamspencer)) — Validate AWS Terraform configurations and run mocked tests. · `1,377 LOC`
 - [fintax](https://github.com/splaice/fintax) ([`@splaice`](https://github.com/splaice)) — Identify programming languages and configuration formats from file contents. · `87,201 LOC`
 - [Fireblood](https://github.com/cinderflaer/fireblood) ([`@cinderflaer`](https://github.com/cinderflaer)) — Experiment with memory management, caching and MCP automation for Gecko browsers. · `27,828 LOC`
