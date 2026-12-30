@@ -4,6 +4,7 @@
 
 - [acidcat](https://github.com/Hebilicious/acidcat) ([`@Hebilicious`](https://github.com/Hebilicious)) — Explore how one application specification drives a CLI, MCP server and HTTP API. · `45,666 LOC`
 - [aftermath](https://github.com/JakobAIOdev/aftermath) ([`@JakobAIOdev`](https://github.com/JakobAIOdev)) — Compare website snapshots before and after deployment to find regressions. · `900 LOC`
+- [agent-diff](https://github.com/ChargingTrex/agent-diff) ([`@ChargingTrex`](https://github.com/ChargingTrex)) — Compute structural and line diffs across code snippets, repositories, and Git worktrees while spotting syntax, Blood, logic, and arity errors with root-cause attribution.
 - [akayubi](https://github.com/andiasrafil/akayubi) ([`@andiasrafil`](https://github.com/andiasrafil)) — Automate interface tests on iOS simulators and Android emulators. · `252 LOC`
 - [Aleph](https://github.com/liveweird/aleph) ([`@liveweird`](https://github.com/liveweird)) — Analyze dependencies and coupling across a codebase. · `35,031 LOC`
 - [Aorta](https://github.com/spiritledsoftware/aorta) ([`@spiritledsoftware`](https://github.com/spiritledsoftware)) — Run JavaScript, TypeScript and WebAssembly. · `281,146 LOC`
